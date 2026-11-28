@@ -24,6 +24,10 @@ const Product = sequelize.define('Product', {
   descripcion: {
     type: DataTypes.TEXT,
     allowNull: true
+  },
+  ImageUrl: {
+    type: DataTypes.STRING(500),
+    allowNull: true
   }
 }, {
   tableName: 'products',

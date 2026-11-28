@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const productsRouter = require('./routes/products');
+const categoriesRouter = require('./routes/categories');
 
 const app = express();
 
@@ -8,6 +9,7 @@ app.use(cors());
 app.use(express.json());
 
 app.use('/api/products', productsRouter);
+app.use('/api/categories', categoriesRouter);
 
 app.get('/', (req, res) => {
   res.json({ message: 'API E-commerce funcionando' });
